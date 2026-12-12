@@ -1,0 +1,16 @@
+kafka-python
+pyspark
+redis
+faker
+pandas
+numpy
+scikit-learn
+xgboost
+fastapi
+uvicorn
+streamlit
+plotly
+python-dotenv
+joblib
+requests
+websockets
