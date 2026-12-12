@@ -1,0 +1,10 @@
+
+fastapi
+uvicorn[standard]
+streamlit
+streamlit-autorefresh
+plotly
+pandas
+requests
+redis
+pydantic
